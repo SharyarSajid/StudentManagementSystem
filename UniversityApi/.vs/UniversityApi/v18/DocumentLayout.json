@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\dtos\\studentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\dtos\\studentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|d:\\programmingpractice\\studentmanagementsystem\\universityapi\\universityapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9415DEC-7057-4D15-A187-CB539962464A}|UniversityApi\\UniversityApi.csproj|solutionrelative:universityapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Program.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Program.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Program.cs",
+              "RelativeToolTip": "UniversityApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:56:40.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Models\\User.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Models\\User.cs",
+              "RelativeToolTip": "UniversityApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:56:33.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Models\\Role.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Models\\Role.cs",
+              "RelativeToolTip": "UniversityApi\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:56:20.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "UniversityApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T12:04:59.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "UniversityApi\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T12:03:34.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "UniversityApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T12:04:50.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Dtos\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Dtos\\AuthDtos.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Dtos\\AuthDtos.cs",
+              "RelativeToolTip": "UniversityApi\\Dtos\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:53:09.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentDtos.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Dtos\\StudentDtos.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Dtos\\StudentDtos.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Dtos\\StudentDtos.cs",
+              "RelativeToolTip": "UniversityApi\\Dtos\\StudentDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:53:16.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\appsettings.json",
+              "RelativeDocumentMoniker": "UniversityApi\\appsettings.json",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\appsettings.json",
+              "RelativeToolTip": "UniversityApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T12:06:48.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "UniversityApi\\Models\\Student.cs",
+              "ToolTip": "D:\\ProgrammingPractice\\StudentManagementSystem\\UniversityApi\\UniversityApi\\Models\\Student.cs",
+              "RelativeToolTip": "UniversityApi\\Models\\Student.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:56:24.244Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
