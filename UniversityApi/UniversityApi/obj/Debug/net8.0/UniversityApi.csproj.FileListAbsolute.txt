@@ -342,3 +342,4 @@ D:\ProgrammingPractice\StudentManagementSystem\UniversityApi\UniversityApi\obj\D
 D:\ProgrammingPractice\StudentManagementSystem\UniversityApi\UniversityApi\obj\Debug\net8.0\UniversityApi.pdb
 D:\ProgrammingPractice\StudentManagementSystem\UniversityApi\UniversityApi\obj\Debug\net8.0\UniversityApi.genruntimeconfig.cache
 D:\ProgrammingPractice\StudentManagementSystem\UniversityApi\UniversityApi\obj\Debug\net8.0\ref\UniversityApi.dll
+D:\ProgrammingPractice\StudentManagementSystem\UniversityApi\UniversityApi\obj\Debug\net8.0\UniversityApi.sourcelink.json
